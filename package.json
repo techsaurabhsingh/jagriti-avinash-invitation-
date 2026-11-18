@@ -1,5 +1,5 @@
 {
-  "name": "avinash-jagriti-engagement-invitation",
+  "name": "jagriti-avinash-engagement-invitation",
   "private": true,
   "version": "1.0.0",
   "type": "module",
@@ -8,7 +8,7 @@
     "build": "vite build",
     "video:preview": "remotion studio video/index.jsx",
     "video:preview-export": "remotion render video/index.jsx EngagementInvitation output/preview-10s.mp4 --codec h264 --audio-codec aac --frames=0-299",
-    "video:render": "remotion render video/index.jsx EngagementInvitation output/avinash-jagriti-engagement.mp4 --codec h264 --audio-codec aac"
+    "video:render": "remotion render video/index.jsx EngagementInvitation output/jagriti-avinash-engagement.mp4 --codec h264 --audio-codec aac"
   },
   "dependencies": {
     "@remotion/cli": "^4.0.361",
