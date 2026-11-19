@@ -121,6 +121,16 @@ main:not(.is-visible) { display: none; }
 .hero-extra { max-width: 520px; margin: 0 auto 24px; color: #866d69; font: italic 1.05rem/1.65 var(--serif); }
 .scroll-cue { display: inline-flex; flex-direction: column; align-items: center; gap: 8px; color: #8c725f; font-size: .62rem; letter-spacing: .12em; }.scroll-cue svg { animation: nudge 1.5s ease-in-out infinite; }
 @keyframes nudge { 50% { transform: translateY(5px); } }
+.wedding-rings { position:absolute; top:calc(100% + 2px); left:50%; z-index:2; width:min(360px,84vw); height:48px; overflow:visible; pointer-events:none; transform:translateX(-50%); animation:ring-glow 8s ease-in-out infinite; }
+.wedding-rings svg { display:block; width:100%; height:100%; overflow:visible; }
+.wedding-ring { transform-box:fill-box; transform-origin:center; opacity:0; }
+.wedding-ring-left { animation:ring-roll-left 8s linear infinite; }
+.wedding-ring-right { animation:ring-roll-right 8s linear infinite; }
+.wedding-ring-sparkle { opacity:0; transform-box:fill-box; transform-origin:center; animation:ring-sparkle 8s ease-in-out infinite; }
+@keyframes ring-roll-left { 0%,90%,100% { opacity:0; transform:translateX(-66px) rotate(-220deg); } 4% { opacity:1; } 30%,68%,77% { opacity:1; transform:translateX(140px) rotate(420deg); } 90% { transform:translateX(-66px) rotate(600deg); } }
+@keyframes ring-roll-right { 0%,90%,100% { opacity:0; transform:translateX(66px) rotate(220deg); } 4% { opacity:1; } 30%,68%,77% { opacity:1; transform:translateX(-140px) rotate(-420deg); } 90% { transform:translateX(66px) rotate(-600deg); } }
+@keyframes ring-sparkle { 0%,28%,70%,100% { opacity:0; transform:scale(.65); } 34%,58% { opacity:.95; transform:scale(1); } }
+@keyframes ring-glow { 0%,22%,76%,100% { filter:drop-shadow(0 0 0 #c49a4b00); } 34%,65% { filter:drop-shadow(0 0 11px #c49a4b96) drop-shadow(0 0 3px #e1c678b8); } }
 .hero-flower { position: absolute; z-index: 1; width: min(30vw,330px); opacity: .5; }.flower-left { bottom: -55px; left: -20px; }.flower-right { top: -20px; right: -28px; }
 .hero-note { position: absolute; bottom: 18px; color: #8b766b; font-size: .56rem; letter-spacing: .21em; }
 
