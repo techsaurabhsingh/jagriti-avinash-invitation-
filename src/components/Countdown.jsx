@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-const target = Date.parse('2026-12-12T19:00:00+05:30');
+const target = Date.parse('2026-12-12T18:00:00+05:30');
 export default function Countdown() {
   const [left, setLeft] = useState(Math.max(0,target-Date.now()));
   useEffect(()=>{const id=setInterval(()=>setLeft(Math.max(0,target-Date.now())),1000);return()=>clearInterval(id)},[]);
