@@ -14,7 +14,7 @@ const address = 'Ground Floor, Kasturi Padam Complex, Opposite Dmart Road, Secto
 const maps = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent('Maharaja Banquet, ' + address)}`;
 const inviteMessage = 'Together with our families, we invite you to celebrate the beginning of our forever.';
 const decorativeMessage = 'With immense joy and happiness, we invite you to join us as we celebrate a beautiful new beginning.';
-const shareMessage = 'You\'re invited to celebrate the engagement of Dr. Jagriti .D. Singh & Dr. Avinash .R. Singh on 12 December 2026 at 7:00 PM. We would love to celebrate this special occasion with you. Open your invitation here: ';
+const shareMessage = 'You\'re invited to celebrate the engagement of Dr. Jagriti .D. Singh & Dr. Avinash .R. Singh on 12 December 2026 at 6:00 PM. We would love to celebrate this special occasion with you. Open your invitation here: ';
 
 function Ornament({ floral = false }) { return <div className={`ornament ${floral ? 'ornament-floral' : ''}`} aria-hidden="true"><span/><i>{floral ? '❀' : '✦'}</i><span/></div>; }
 function Monogram({ wreath = false }) { return <div className={`monogram ${wreath ? 'monogram-wreath' : ''}`} role="img" aria-label="Jagriti and Avinash monogram">{wreath && <span className="wreath-left">❧</span>}<img className="aj-monogram-image" src="/images/aj-monogram.png" alt=""/>{wreath && <span className="wreath-right">❧</span>}</div>; }
@@ -70,7 +70,7 @@ function App() {
             <h3 className="card-event">Engagement Ceremony</h3>
             <div className="card-names"><span>Dr. JAGRITI <b className="name-initial">.D.</b> SINGH</span><i>&amp;</i><span>Dr. AVINASH <b className="name-initial">.R.</b> SINGH</span></div>
             <p className="card-message">“{inviteMessage}”</p>
-            <div className="event-plaque"><div><CalendarDays size={18}/><span>THE DATE</span><strong>12 December 2026</strong></div><i/><div><Clock3 size={18}/><span>THE TIME</span><strong>7:00 PM</strong></div></div>
+            <div className="event-plaque"><div><CalendarDays size={18}/><span>THE DATE</span><strong>12 December 2026</strong></div><i/><div><Clock3 size={18}/><span>THE TIME</span><strong>6:00 PM</strong></div></div>
             <div className="card-venue"><MapPin size={17}/><div><span>THE CELEBRATION</span><strong>MAHARAJA BANQUET</strong><p>Ground Floor, Kasturi Padam Complex,<br/>Opposite Dmart Road,<br/>Sector 10, Airoli,<br/>Navi Mumbai, Maharashtra 400701.</p></div></div>
             <Ornament floral/><span className="hosted-label">WITH LOVE AND BLESSINGS</span><p className="hosted">Hosted by The Singh Family</p>
           </div>
@@ -79,7 +79,7 @@ function App() {
 
       <section className="countdown-section section-shell page-countdown" id="countdown"><Botanical className="countdown-flower countdown-left"/><Botanical className="countdown-flower countdown-right" flip/>
         <Frame variant="rounded" className="count-frame page-sheet"><Reveal><div className="section-heading"><span className="eyebrow">A MOMENT WE'RE COUNTING ON</span><h2>Until we celebrate <i>together</i></h2><Ornament floral/></div>
-          <div className="event-plaque countdown-plaque"><div><CalendarDays size={18}/><span>THE DATE</span><strong>12 December 2026</strong></div><i/><div><Clock3 size={18}/><span>THE TIME</span><strong>7:00 PM</strong></div></div>
+          <div className="event-plaque countdown-plaque"><div><CalendarDays size={18}/><span>THE DATE</span><strong>12 December 2026</strong></div><i/><div><Clock3 size={18}/><span>THE TIME</span><strong>6:00 PM</strong></div></div>
           <Countdown/><p className="timezone-note">Indian Standard Time · Asia/Kolkata</p>
         </Reveal></Frame>
       </section>
